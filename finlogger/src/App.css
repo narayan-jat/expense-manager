@@ -1,0 +1,8 @@
+.app-shell {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f8f9fa 0%, #eef1f3 100%);
+}
+
+.app-shell main {
+  padding-bottom: 2rem;
+}

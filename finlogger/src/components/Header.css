@@ -1,0 +1,21 @@
+.finlogger-header {
+  background-color: #007d79;
+}
+
+.finlogger-header-inner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.finlogger-heading {
+  font-size: clamp(1.75rem, 4vw, 2.3rem);
+  font-style: italic;
+  color: #ffffff;
+  font-family: Verdana, Geneva, sans-serif;
+  font-weight: 600;
+}
+
+.finlogger-tagline {
+  font-size: 1rem;
+  color: #f0f7f6;
+}

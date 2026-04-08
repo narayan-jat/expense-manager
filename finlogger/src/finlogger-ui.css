@@ -1,0 +1,33 @@
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Shared action styles — pairs with Bootstrap */
+.finlogger-btn-primary {
+  background-color: #007d79 !important;
+  border-color: #007d79 !important;
+}
+
+.finlogger-btn-primary:hover,
+.finlogger-btn-primary:focus {
+  background-color: #006663 !important;
+  border-color: #006663 !important;
+}
+
+.expButton.icon-btn {
+  background-color: #007d79;
+  border-color: #007d79;
+  padding: 0.25rem 0.5rem;
+}
+
+.expDelete.icon-btn {
+  background-color: transparent;
+  border-color: #dc3545;
+  color: #dc3545;
+  padding: 0.25rem 0.5rem;
+}
+
+.expDelete.icon-btn:hover {
+  background-color: #dc3545;
+  color: #fff;
+}
